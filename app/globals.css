@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+1+Code:wght@100..700&display=swap');
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  font-family: 'M PLUS 1 Code';
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+  .image-rotate > .rotate {
+    animation: App-logo-spin infinite 20s linear;
+  }
+
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.myImage{
+  border-radius: 100%;
+  width: 50%;
+}
+.imgList{
+  border-radius: 100%;
+}
+.productImage{
+  width: 100%;
+  margin-top: 10px;
+}
+.name{
+  padding-left: 10px;
+  padding-bottom: 5px;
+}
+h2{
+  margin: 0;
+}
+h3{
+  margin: 3px;
+}
+.home{
+  height: 100%;
+}
+h1{
+  border-left: 5px solid #282c34;
+  padding-left: 20px;
+}
+li{
+  list-style: none;
+}
+@media screen and (max-width: 400px) {
+  .myImage{
+    width: 90%;
+    border-radius: 100%;
+  }
+  .name{
+    padding-left: 10px;
+    padding-bottom: 5px;
+    font-size: 10px;
+  }
+  h2{
+    font-size: 15px;
+  }
+
+  h1{
+    font-size: 20px;
+  }
+  h3{
+    font-size: 12px;
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

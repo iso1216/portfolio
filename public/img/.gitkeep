@@ -1,0 +1,5 @@
+# 画像バイナリ (cash.png, chunithm.jpg, huro.jpg, karaoke.jpg, mine-sweeper.png,
+# myImage.jpg, noodle.jpg, pokemon.jpg, reversi.png, riza.jpg, seat.png,
+# sutaba.jpg, test.jpg) は旧リポジトリの public/img から別途移行する。
+# 各ページの画像参照は旧サイトと同一の URL (github.com/iso1216/portfolio の
+# raw 画像) を使っているため、移行前でも表示は維持される。
